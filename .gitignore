@@ -1,0 +1,8 @@
+# claves, códigos y contenido privado viven fuera del repositorio
+CLAVES*
+codigo-carga*
+aula-contenido-privado/
+*.pptx
+*.docx
+*.zip
+.env*
